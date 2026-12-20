@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="50%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background with smooth rounded corners -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Background decorative concentric orbital rings -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#6366f1" stroke-width="2.5" opacity="0.3" stroke-dasharray="8 8" />
+  <circle cx="256" cy="256" r="215" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.2" />
+
+  <!-- Interconnected knowledge network nodes -->
+  <line x1="160" y1="180" x2="256" y2="150" stroke="#38bdf8" stroke-width="3" opacity="0.5" />
+  <line x1="352" y1="180" x2="256" y2="150" stroke="#38bdf8" stroke-width="3" opacity="0.5" />
+  <line x1="160" y1="180" x2="190" y2="310" stroke="#818cf8" stroke-width="3" opacity="0.4" />
+  <line x1="352" y1="180" x2="322" y2="310" stroke="#818cf8" stroke-width="3" opacity="0.4" />
+
+  <circle cx="160" cy="180" r="7" fill="#38bdf8" />
+  <circle cx="352" cy="180" r="7" fill="#38bdf8" />
+  <circle cx="190" cy="310" r="6" fill="#818cf8" />
+  <circle cx="322" cy="310" r="6" fill="#818cf8" />
+
+  <!-- Central Academic Cap / Mortarboard Emblem -->
+  <!-- Cap Diamond Top -->
+  <polygon points="256,150 395,215 256,275 117,215" fill="#ffffff" />
+  <polygon points="256,158 382,215 256,268 130,215" fill="url(#accentGrad)" />
+
+  <!-- Cap Skull Base -->
+  <path d="M 175,245 L 175,300 C 175,345 337,345 337,300 L 337,245 C 310,265 284,275 256,275 C 228,275 202,265 175,245 Z" fill="#ffffff" />
+  <path d="M 183,254 L 183,298 C 183,334 329,334 329,298 L 329,254 C 304,268 280,273 256,273 C 232,273 208,268 183,254 Z" fill="#312e81" />
+
+  <!-- Tassel ribbon & golden pendant -->
+  <path d="M 256,215 Q 360,225 385,290" fill="none" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" />
+  <circle cx="386" cy="296" r="9" fill="#f59e0b" stroke="#ffffff" stroke-width="2" />
+  <line x1="386" y1="305" x2="386" y2="325" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Open Book of Knowledge Base at Bottom -->
+  <path d="M 160,375 C 205,365 240,372 256,385 C 272,372 307,365 352,375 L 352,398 C 307,388 272,395 256,408 C 240,395 205,388 160,398 Z" fill="#ffffff" opacity="0.95" />
+  <line x1="256" y1="385" x2="256" y2="408" stroke="#cbd5e1" stroke-width="3" />
+
+  <!-- JanConnect J-C Connectivity Sparkle -->
+  <g transform="translate(256, 105)">
+    <path d="M 0,-18 Q 0,0 18,0 Q 0,0 0,18 Q 0,0 -18,0 Q 0,0 0,-18 Z" fill="#fef08a" />
+    <circle cx="0" cy="0" r="4" fill="#ffffff" />
+  </g>
+</svg>

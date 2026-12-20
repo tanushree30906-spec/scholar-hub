@@ -1,0 +1,6 @@
+{
+  "name": "CampusDeck - Student Portal & Photo Question Solver",
+  "description": "All-in-one student portal featuring Gemini AI Question Solver and Academic Chatbox for text and photo problems in English, Hindi, and Hinglish, low-data YouTube lectures, course scholarships, competitions, and offline quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
